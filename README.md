@@ -1,55 +1,61 @@
 <h1 align="center">Hey there, I'm Vansh 👋</h1>
+
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=00F7FF&center=true&vCenter=true&multiline=true&lines=🚀+AI+%7C+ML+%7C+CV+Enthusiast;🤖+Real-Time+Systems+%7C+LLM+Apps;🧠+Always+Learning+%7C+Building+Cool+Stuff" />
+  <b>Robotics Engineer · Navigation, Mapping & Perception</b>
 </p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=00B8D4&center=true&vCenter=true&width=600&lines=Autonomous+navigation+for+mobile+robots;Visual+SLAM+%7C+3D+perception;Robots+that+find+their+own+way" alt="Autonomous navigation, visual SLAM and 3D perception" />
+</p>
 
 ---
 
 ### 🚀 About Me
 
-- 🎓 Final Year Engineering Student | Passionate about AI, ML, and Real-Time Systems  
-- 🤖 Core Member @ MARS (Mechatronics and Robotics Society)  
-- 🔬 Exploring: Deep Learning, LLMs, Anomaly Detection, Computer Vision, and NLP  
-- 📚 Strong in Python, TensorFlow, Keras, OpenCV, Pandas, and ROS  
-- 🛠️ Building practical AI projects that solve real-world problems  
-- 🧠 Always learning something new and pushing boundaries  
+- 🤖 Robotics engineer working on navigation, mapping and perception for mobile robots
+- 🗺️ I like getting robots to explore, map and move through indoor spaces on their own
+- 🔬 Interested in visual SLAM, semantic exploration and embodied AI
+- 🎓 Electronics & Communication Engineering, Thapar Institute of Engineering and Technology
+
+---
+
+### 🤖 What I Work On
+
+I build the autonomy stack that takes an indoor robot from an unknown building to a map it can navigate.
+
+- **Localization:** camera-based visual SLAM, fused with IMU and wheel odometry so the robot keeps its position when one source gets unreliable
+- **Mapping:** live 3D reconstruction from depth data, turned into costmaps the planner can use
+- **Exploration:** the robot picks its own next goal by combining unexplored frontiers with what it recognizes around it
+- **Perception:** open-vocabulary detection plus depth, so a detected door becomes a place on the map the robot can drive to
+- **Planning and control:** a global planner that respects the robot's turning limits, with a predictive local controller for smooth motion and obstacle avoidance
+- **Running on the robot:** everything runs on an onboard edge computer, so I spend a lot of time on CPU scheduling, latency and sensor sync
+
+*The code is private, so the public repos here are from earlier projects.*
+
+---
+
+### 🧰 Tech Stack
+
+- **Robotics:** ROS 2, Nav2, visual SLAM, sensor fusion (EKF), ros2_control
+- **Perception & ML:** open-vocabulary detection, depth perception, OpenCV, TensorFlow
+- **Software:** Python, Docker, Linux, NVIDIA Jetson
 
 ---
 
 ### 🧪 Projects
 
-#### 🔍 Abnormal Event Detection in Surveillance Videos  
-> **Python, TensorFlow, Keras, OpenCV**  
-Built a real-time anomaly detection system using autoencoders and C3D features for spatiotemporal surveillance video analysis. Achieved 90%+ accuracy on Avenue and UCSD datasets with real-time inference capability.  
-[🔗 View Project](https://github.com/Deepspacee12/Abnormal-event-detector.git)
+- **[Abnormal Event Detection in Surveillance Videos](https://github.com/Deepspacee12/Abnormal-event-detector)**: real-time video anomaly detection with autoencoders and C3D features
+- **[Visual Product Recommendation](https://github.com/Deepspacee12/Computer_Vison-based-product-recomendation-system)**: finds similar products using ResNet50 embeddings and k-NN search
+- **[Medical Report Summarization](https://github.com/Deepspacee12/Medical-Report-Summarization)**: extracts and summarizes medical PDFs with an LLM
+- **[Stock Price Forecasting](https://github.com/Deepspacee12/Stock_detection_apple)**: LSTM time-series model for stock prices
 
 ---
-
-#### 🏥 Medical Report Summarization with LLMs  
-> **Python, OpenAI API, spaCy, pdfplumber, pandas**  
-Developed a clinical NLP pipeline using GPT-3 for summarizing medical PDFs with keyword context. Extracted data using `pdfplumber`, structured text with `pandas`, and enhanced readability via LLM-based summarization.  
-[🔗 View Project](https://github.com/Deepspacee12/Medical-Report-Summarization.git)
-
----
-
-#### 📈 Stock Price Forecasting with LSTM  
-> **Python, TensorFlow, Pandas, Matplotlib**  
-Designed an LSTM-based time-series model to predict S&P 500 stock prices. Preprocessed and visualized data, achieving low test MSE (0.02).  
-[🔗 View Project](https://github.com/Deepspacee12/Stock_detection_apple.git)
-
----
-
-### 👗👕Computer_Vison-based-product-recomendation-system
-> **Python, ResNet50, TensorFlow, Streamlit**
-Built a content-based recommendation engine using ResNet50 feature embeddings and k-NN similarity search for personalized product suggestions.
-> [🔗 View Project](https://github.com/Deepspacee12/Computer_Vison-based-product-recomendation-system.git)
 
 ### 🔗 Connect With Me
 
-[![LinkedIn](https://www.linkedin.com/in/vansh-khanna-8a3276252/)]  
-[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vanshkhanna2608@gmail.com)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/vansh-khanna-8a3276252/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vanshkhanna2608@gmail.com)
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yourusername&label=Profile+Views&color=blue" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=Deepspacee12&label=Profile+Views&color=blue" alt="Profile views" />
 </p>
